@@ -1,11 +1,13 @@
-name: bsgp7030-assignment5b
+name: bsgp7030-assignment5b-ai
 channels:
   - conda-forge
   - defaults
 dependencies:
-  - r-base>=4.3
+  - r-base=4.3
   - r-caret
-  - r-ellipse
+  - r-kernlab
   - r-randomforest
+  - r-e1071
+  - r-ellipse
   - jupyter
   - r-irkernel
