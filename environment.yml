@@ -1,0 +1,11 @@
+name: bsgp7030-assignment5b
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - r-base>=4.3
+  - r-caret
+  - r-ellipse
+  - r-randomforest
+  - jupyter
+  - r-irkernel
